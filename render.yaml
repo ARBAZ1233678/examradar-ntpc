@@ -1,0 +1,58 @@
+services:
+  - type: web
+    name: examradar-ntpc
+    runtime: node
+    buildCommand: npm install --omit=dev
+    startCommand: npm start
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: 22.16.0
+      - key: LOCAL_PREVIEW
+        value: 'false'
+      - key: PYQ_REUSE_APPROVED
+        value: 'false'
+      - key: PREMIUM_CONTENT_APPROVED
+        value: 'false'
+      - key: LAUNCH_APPROVED
+        value: 'false'
+      - key: GOOGLE_AUTH_ENABLED
+        value: 'false'
+      - key: EMAIL_OTP_ENABLED
+        value: 'false'
+      - key: PAYMENT_MODE
+        value: test
+      - key: PUBLIC_BASE_URL
+        sync: false
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_ANON_KEY
+        sync: false
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        sync: false
+      - key: RAZORPAY_KEY_ID
+        sync: false
+      - key: RAZORPAY_KEY_SECRET
+        sync: false
+      - key: RAZORPAY_WEBHOOK_SECRET
+        sync: false
+      - key: TEST_EMAILS
+        value: mdarbaz0963@gmail.com
+      - key: BUSINESS_NAME
+        sync: false
+      - key: BUSINESS_ADDRESS
+        sync: false
+      - key: SUPPORT_EMAIL
+        value: mdarbaz0963@gmail.com
+      - key: PRICE_PAISE
+        value: '14900'
+      - key: REFERENCE_PRICE_PAISE
+        value: '29900'
+      - key: ACCESS_DAYS
+        value: '90'
+      - key: REFUND_POLICY
+        sync: false
+      - key: GSTIN
+        sync: false
